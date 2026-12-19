@@ -1,5 +1,46 @@
-h1 {
+/* h1 {
     color: greenyellow;
     background-color: blueviolet;
     text-align: center;
+}
+
+.op {
+    font-style: italic;
+}
+
+#green {
+    color: green;
+}
+
+option {
+    background-color: blue;
+}
+
+.pink {
+    background-color: pink;
+}
+
+label {
+    color: red;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+ div {
+    background-color: aqua;
+    /* border-width: 5px;
+    border-style: solid;
+    border-color: black; */
+    border: 5px solid blue;
+    padding: 20px;
+    margin: 0px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    margin: 40% 0 40% 40% ;
+    outline: 2px dashed black;
+    overflow-x: hidden;
+    overflow-y: scroll;
 }
